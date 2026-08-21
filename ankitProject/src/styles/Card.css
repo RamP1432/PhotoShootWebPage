@@ -10,13 +10,13 @@
   background: white;
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   height: 100%;
   display: flex;
   flex-direction: column;
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
   position: relative;
   -webkit-tap-highlight-color: transparent;
 }
@@ -54,7 +54,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.3s ease;
+  transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .card:hover .card-image {
@@ -69,7 +69,7 @@
   bottom: 0;
   background: rgba(0, 0, 0, 0.3);
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .card:hover .card-overlay {
@@ -90,7 +90,7 @@
   margin: 0 0 0.75rem 0;
   color: #333;
   letter-spacing: 0.3px;
-  transition: color 0.3s ease;
+  transition: color 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .card:hover .card-title {
@@ -114,7 +114,7 @@
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
   position: relative;
   overflow: hidden;
@@ -150,32 +150,34 @@
 /* Mobile Responsive - Card */
 @media (max-width: 768px) {
   .card {
-    transition: all 0.3s ease;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   }
 
   .card:active {
-    transform: translateY(-4px);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
   }
 
   .card-image {
-    transition: transform 0.3s ease;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
 
   .card:active .card-image {
-    transform: scale(1.03);
+    transform: scale(1.02);
   }
 
   .card-overlay {
-    transition: opacity 0.3s ease;
+    transition: opacity 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
 
   .card:active .card-overlay {
-    opacity: 0.5;
+    opacity: 0.3;
   }
 
   .card-title {
-    transition: color 0.3s ease;
+    transition: color 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    font-size: 1.1rem;
   }
 
   .card:active .card-title {
@@ -183,11 +185,11 @@
   }
 
   .card-button {
-    transition: all 0.3s ease;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
 
   .card-button:active {
-    transform: scale(0.98);
+    transform: scale(0.99);
   }
 
   .card-image-container {
@@ -198,10 +200,6 @@
     padding: 1.2rem;
   }
 
-  .card-title {
-    font-size: 1.1rem;
-  }
-
   .card-description {
     font-size: 0.9rem;
   }
@@ -209,16 +207,17 @@
 
 @media (max-width: 480px) {
   .card {
-    transition: all 0.3s ease;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   }
 
   .card:active {
-    transform: translateY(-3px);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px) scale(1.01);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
   }
 
   .card-image {
-    transition: transform 0.3s ease;
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
 
   .card:active .card-image {
@@ -226,15 +225,16 @@
   }
 
   .card-overlay {
-    transition: opacity 0.3s ease;
+    transition: opacity 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
   }
 
   .card:active .card-overlay {
-    opacity: 0.4;
+    opacity: 0.25;
   }
 
   .card-title {
-    transition: color 0.3s ease;
+    transition: color 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    font-size: 1rem;
   }
 
   .card:active .card-title {
@@ -242,13 +242,13 @@
   }
 
   .card-button {
-    transition: all 0.3s ease;
+    transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
     padding: 0.7rem 1.2rem;
     font-size: 0.9rem;
   }
 
   .card-button:active {
-    transform: scale(0.97);
+    transform: scale(0.99);
   }
 
   .card-image-container {
@@ -257,9 +257,5 @@
 
   .card-content {
     padding: 1rem;
-  }
-
-  .card-title {
-    font-size: 1rem;
   }
 }
