@@ -10,7 +10,7 @@ function Footer() {
           <div className="contact-details">
             <div className="contact-item">
               <span className="contact-label">Name:</span>
-              <p className="contact-value">Ankit Sont</p>
+              <p className="contact-value">Ankit Soni</p>
             </div>
             <div className="contact-item">
               <span className="contact-label">📱 Contact:</span>
@@ -26,10 +26,10 @@ function Footer() {
         <div className="footer-section">
           <h3>Follow Us</h3>
           <div className="social-links">
-            <a href="#" className="social-link">Facebook</a>
-            <a href="#" className="social-link">Instagram</a>
-            <a href="#" className="social-link">WhatsApp</a>
-            <a href="#" className="social-link">YouTube</a>
+            <a href="https://www.facebook.com/ankit_cinefilms" target="_blank" rel="noopener noreferrer" className="social-link">Facebook</a>
+            <a href="https://www.instagram.com/ankit_cinefilms?igsi=MWFyaGw4ajcyeGEwdw==" target="_blank" rel="noopener noreferrer" className="social-link">Instagram</a>
+            <a href="https://wa.me/7007475280" target="_blank" rel="noopener noreferrer" className="social-link">WhatsApp</a>
+            <a href="tel:7007475280" className="social-link">Call</a>
           </div>
         </div>
 
@@ -44,7 +44,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <p>&copy; 2024 Ankit Cinefilms. All rights reserved. | Professional Photography Services</p>
+        <p>&copy; 2026 Ankit Cinefilms. All rights reserved. | Professional Photography Services</p>
       </div>
     </footer>
   );
