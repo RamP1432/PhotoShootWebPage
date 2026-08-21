@@ -58,6 +58,7 @@
   transition: all 0.3s ease;
   cursor: pointer;
   position: relative;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .nav-link::after {
@@ -135,6 +136,7 @@
 
   .logo {
     font-size: 1.5rem;
+    animation: slideInDown 0.6s ease-out;
   }
 
   .tagline {
@@ -150,6 +152,15 @@
   .nav-link {
     font-size: 0.9rem;
     padding: 0.4rem 0.8rem;
+    transition: all 0.3s ease;
+  }
+
+  .nav-link::after {
+    transition: all 0.3s ease;
+  }
+
+  .nav-link:active::after {
+    width: 100%;
   }
 
   .hero-banner {
@@ -158,10 +169,12 @@
 
   .hero-text h2 {
     font-size: 1.8rem;
+    animation: fadeInUp 0.8s ease-out;
   }
 
   .hero-text p {
     font-size: 1rem;
+    animation: fadeInUp 0.8s ease-out 0.2s both;
   }
 }
 
@@ -172,6 +185,7 @@
 
   .logo {
     font-size: 1.3rem;
+    animation: slideInDown 0.6s ease-out;
   }
 
   .nav {
@@ -181,6 +195,15 @@
   .nav-link {
     font-size: 0.75rem;
     padding: 0.3rem 0.5rem;
+    transition: all 0.3s ease;
+  }
+
+  .nav-link::after {
+    transition: all 0.3s ease;
+  }
+
+  .nav-link:active::after {
+    width: 100%;
   }
 
   .hero-banner {
@@ -189,9 +212,11 @@
 
   .hero-text h2 {
     font-size: 1.4rem;
+    animation: fadeInUp 0.8s ease-out;
   }
 
   .hero-text p {
     font-size: 0.9rem;
+    animation: fadeInUp 0.8s ease-out 0.2s both;
   }
 }

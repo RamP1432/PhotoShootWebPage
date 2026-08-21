@@ -178,6 +178,7 @@
   display: inline-block;
   min-width: 150px;
   text-align: center;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .phone-btn {
@@ -213,6 +214,15 @@
     padding: 1rem;
   }
 
+  .back-button {
+    transition: all 0.3s ease;
+  }
+
+  .back-button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(102, 126, 234, 0.3);
+  }
+
   .detail-image {
     height: 300px;
   }
@@ -227,6 +237,25 @@
   .pricing-section,
   .contact-section {
     padding: 1.5rem;
+    transition: all 0.3s ease;
+  }
+
+  .feature-item {
+    transition: all 0.3s ease;
+  }
+
+  .feature-item:active {
+    background: #f0f2ff;
+    transform: translateX(3px);
+  }
+
+  .contact-btn {
+    transition: all 0.3s ease;
+  }
+
+  .contact-btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   }
 
   .features-list {
@@ -248,6 +277,15 @@
     padding: 0.75rem;
   }
 
+  .back-button {
+    transition: all 0.3s ease;
+  }
+
+  .back-button:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 8px rgba(102, 126, 234, 0.25);
+  }
+
   .detail-image {
     height: 200px;
   }
@@ -255,6 +293,13 @@
   .detail-header h1 {
     font-size: 1.6rem;
     padding: 1.2rem;
+  }
+
+  .description-section,
+  .features-section,
+  .pricing-section,
+  .contact-section {
+    transition: all 0.3s ease;
   }
 
   .description-section h2,
@@ -273,6 +318,15 @@
     font-size: 0.95rem;
   }
 
+  .feature-item {
+    transition: all 0.3s ease;
+  }
+
+  .feature-item:active {
+    background: #f0f2ff;
+    transform: translateX(2px);
+  }
+
   .price-text {
     font-size: 1.6rem;
   }
@@ -280,5 +334,11 @@
   .contact-btn {
     padding: 0.8rem 1.5rem;
     font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+
+  .contact-btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
   }
 }

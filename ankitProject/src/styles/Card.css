@@ -18,6 +18,7 @@
   flex-direction: column;
   transform: translateY(0);
   position: relative;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .card::before {
@@ -148,6 +149,47 @@
 
 /* Mobile Responsive - Card */
 @media (max-width: 768px) {
+  .card {
+    transition: all 0.3s ease;
+  }
+
+  .card:active {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  }
+
+  .card-image {
+    transition: transform 0.3s ease;
+  }
+
+  .card:active .card-image {
+    transform: scale(1.03);
+  }
+
+  .card-overlay {
+    transition: opacity 0.3s ease;
+  }
+
+  .card:active .card-overlay {
+    opacity: 0.5;
+  }
+
+  .card-title {
+    transition: color 0.3s ease;
+  }
+
+  .card:active .card-title {
+    color: #667eea;
+  }
+
+  .card-button {
+    transition: all 0.3s ease;
+  }
+
+  .card-button:active {
+    transform: scale(0.98);
+  }
+
   .card-image-container {
     height: 200px;
   }
@@ -166,6 +208,49 @@
 }
 
 @media (max-width: 480px) {
+  .card {
+    transition: all 0.3s ease;
+  }
+
+  .card:active {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-image {
+    transition: transform 0.3s ease;
+  }
+
+  .card:active .card-image {
+    transform: scale(1.02);
+  }
+
+  .card-overlay {
+    transition: opacity 0.3s ease;
+  }
+
+  .card:active .card-overlay {
+    opacity: 0.4;
+  }
+
+  .card-title {
+    transition: color 0.3s ease;
+  }
+
+  .card:active .card-title {
+    color: #667eea;
+  }
+
+  .card-button {
+    transition: all 0.3s ease;
+    padding: 0.7rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .card-button:active {
+    transform: scale(0.97);
+  }
+
   .card-image-container {
     height: 180px;
   }
@@ -176,10 +261,5 @@
 
   .card-title {
     font-size: 1rem;
-  }
-
-  .card-button {
-    padding: 0.7rem 1.2rem;
-    font-size: 0.9rem;
   }
 }
